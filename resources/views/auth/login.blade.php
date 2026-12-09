@@ -6,7 +6,8 @@
 <div class="min-h-screen flex items-center justify-center bg-gradient-to-br from-emerald-900 via-slate-900 to-slate-950 p-6">
     <div class="w-full max-w-md bg-white rounded-2xl shadow-2xl p-8">
         <div class="flex items-center gap-3 mb-6">
-            <span class="h-10 w-10 rounded-xl bg-emerald-600 text-white font-bold flex items-center justify-center text-xl">K</span>
+            <img src="{{ asset('hospital.png') }}" alt="Logo Klinik Sehat Bersama"
+                 class="h-10 w-10 object-contain flex-shrink-0">
             <div>
                 <h1 class="text-xl font-bold text-slate-900">Klinik Sehat Bersama</h1>
                 <p class="text-xs text-slate-500">Sistem Informasi Pelayanan & Klaim Asuransi</p>

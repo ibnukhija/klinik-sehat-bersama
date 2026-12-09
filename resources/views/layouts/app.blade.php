@@ -27,7 +27,8 @@
             {{-- Mobile Top Bar --}}
             <div class="lg:hidden bg-slate-900 text-slate-100 px-4 py-3 flex items-center justify-between border-b border-slate-800">
                 <a href="{{ route('dashboard') }}" class="flex items-center gap-2.5">
-                    <span class="h-8 w-8 rounded-lg bg-emerald-500 text-white font-bold flex items-center justify-center">K</span>
+                    <img src="{{ asset('hospital.png') }}" alt="Logo Klinik Sehat Bersama"
+                         class="h-8 w-8 rounded-lg bg-white p-1 object-contain flex-shrink-0">
                     <div>
                         <div class="font-semibold text-sm leading-tight">Klinik Sehat Bersama</div>
                         <div class="text-[11px] text-emerald-400">{{ auth()->user()->roleLabel() }}</div>
@@ -46,7 +47,8 @@
             <aside id="app-sidebar" class="hidden lg:flex w-full lg:w-64 bg-slate-900 text-slate-100 flex-shrink-0 flex-col">
                 <div class="hidden lg:block px-5 py-5 border-b border-slate-800">
                     <a href="{{ route('dashboard') }}" class="flex items-center gap-3">
-                        <span class="h-9 w-9 rounded-lg bg-emerald-500 text-white font-bold flex items-center justify-center text-lg">K</span>
+                        <img src="{{ asset('hospital.png') }}" alt="Logo Klinik Sehat Bersama"
+                             class="h-9 w-9 rounded-lg bg-white p-1 object-contain flex-shrink-0">
                         <div>
                             <div class="font-semibold text-sm leading-tight">Klinik Sehat Bersama</div>
                             <div class="text-xs text-slate-400">Sistem Informasi Klinik</div>
